@@ -16,6 +16,8 @@ GoA3,Indonesia,Soekarno–Hatta Airport Skytrain,,2020,2020
 GoA3,Japan,Disney Resort Line,,27 July 2001,2001-07-27
 GoA3,Pakistan,Lahore Metro,Orange Line,25 October 2020,2020-10-25
 GoA3,Singapore,Sentosa Express,,November 2017,2017-11
+GoA3,Singapore,Mass Rapid Transit (Singapore),North–South MRT line,2017,2017
+GoA3,Singapore,Mass Rapid Transit (Singapore),East–West MRT line,18 June 2017 (Tuas West extension) 28 May 2018 (whole line),2017-06-18
 GoA3,Czech Republic,,Dolní Bousov–Kopidlno railway line,2025,2025
 GoA3,Russia,Trams in Moscow,Tram line 10,2025,2025
 GoA3,Spain,Barcelona Metro,Line 11,2009,2009
@@ -154,11 +156,12 @@ GoA4,Hong Kong,MTR,South Island line (East),28 December 2016,2016-12-28
 GoA4,India,Delhi Metro,Pink Line,14 March 2018,2018-03-14
 GoA4,India,Delhi Metro,Magenta Line,25 December 2017,2017-12-25
 GoA4,India,Delhi Metro,Grey Line,4 October 2019,2019-10-04
-GoA4,India,Mumbai Metro,Line 2,2 April 2022,2022-04-02
-GoA4,India,Mumbai Metro,Line 3,5 October 2024,2024-10-05
-GoA4,India,Mumbai Metro,Line 7,2 April 2022,2022-04-02
+GoA4,India,Mumbai Metro,Yellow Line 2,2 April 2022,2022-04-02
+GoA4,India,Mumbai Metro,Aqua Line 3,5 October 2024,2024-10-05
+GoA4,India,Mumbai Metro,Red Line 7,2 April 2022,2022-04-02
 GoA4,India,Navi Mumbai Metro,Line 1,21 December 2023,2023-12-21
 GoA4,India,Namma Metro,Yellow Line,10 August 2025,2025-08-10
+GoA4,India,Namma Metro,Pink Line,13 November 2026,2026-11-13
 GoA4,Indonesia,Jabodebek LRT,Bekasi Line,28 August 2023,2023-08-28
 GoA4,Indonesia,Jabodebek LRT,Cibubur Line,28 August 2023,2023-08-28
 GoA4,Japan,Kanazawa Seaside Line,,5 July 1989,1989-07-05
@@ -166,7 +169,6 @@ GoA4,Japan,Kobe New Transit,Port Island Line,5 February 1981,1981-02-05
 GoA4,Japan,Kobe New Transit,Rokkō Island Line,21 February 1990,1990-02-21
 GoA4,Japan,Linimo,,6 March 2005,2005-03-06
 GoA4,Japan,Osaka Metro,Nanko Port Town Line,20 October 1991,1991-10-20
-GoA4,Japan,Skyrail Midorizaka Line,,28 August 1998,1998-08-28
 GoA4,Japan,Tokyo Metropolitan Bureau of Transportation,Nippori-Toneri Liner,30 March 2008,2008-03-30
 GoA4,Japan,Wing Shuttle,,4 September 1994,1994-09-04
 GoA4,Japan,Yurikamome,,1 November 1995,1995-11-01
@@ -201,8 +203,6 @@ GoA4,Singapore,Light Rail Transit (Singapore),Punggol LRT line,29 January 2005,2
 GoA4,Singapore,Mass Rapid Transit (Singapore),North East MRT line,20 June 2003,2003-06-20
 GoA4,Singapore,Mass Rapid Transit (Singapore),Circle MRT line,28 May 2009,2009-05-28
 GoA4,Singapore,Mass Rapid Transit (Singapore),Downtown MRT line,22 December 2013,2013-12-22
-GoA4,Singapore,Mass Rapid Transit (Singapore),North–South MRT line,2017,2017
-GoA4,Singapore,Mass Rapid Transit (Singapore),East–West MRT line,18 June 2017 (Tuas West extension) 28 May 2018 (whole line),2017-06-18
 GoA4,Singapore,Mass Rapid Transit (Singapore),Thomson–East Coast MRT line,31 January 2020,2020-01-31
 GoA4,South Korea,Busan-Gimhae Light Rail Transit,,9 September 2011,2011-09-09
 GoA4,South Korea,Busan Metro,Line 4,30 March 2011,2011-03-30
@@ -211,8 +211,8 @@ GoA4,South Korea,Incheon Airport Maglev,,3 February 2016,2016-02-03
 GoA4,South Korea,Incheon Airport Shuttle train,,20 June 2008,2008-06-20
 GoA4,South Korea,Incheon Subway,Line 2,30 July 2016,2016-07-30
 GoA4,South Korea,Seoul Light Rapid Transit,U Line,1 July 2012,2012-07-01
-GoA4,South Korea,Seoul Light Rapid Transit,Everline,26 April 2013,2013-04-26
-GoA4,South Korea,Seoul Light Rapid Transit,Ui LRT,2 September 2017,2017-09-02
+GoA4,South Korea,Seoul Light Rapid Transit,EverLine,26 April 2013,2013-04-26
+GoA4,South Korea,Seoul Light Rapid Transit,Ui–Sinseol Line,2 September 2017,2017-09-02
 GoA4,South Korea,Seoul Light Rapid Transit,Gimpo Goldline,28 September 2019,2019-09-28
 GoA4,South Korea,Seoul Light Rapid Transit,Sillim Line,28 May 2022,2022-05-28
 GoA4,South Korea,Seoul Metropolitan Subway,Shinbundang Line,28 October 2011,2011-10-28
@@ -225,9 +225,9 @@ GoA4,Taiwan,Taoyuan International Airport Skytrain,,18 January 2003,2003-01-18
 GoA4,Thailand,BTS Skytrain,Gold Line,16 December 2020,2020-12-16
 GoA4,Thailand,MRT (Bangkok),Yellow Line,3 June 2023,2023-06-03
 GoA4,Thailand,MRT (Bangkok),Pink Line,21 November 2023,2023-11-21
-GoA4,Turkey,Istanbul Metro,Line M5,15 September 2017,2017-09-15
-GoA4,Turkey,Istanbul Metro,Line M7,28 November 2020,2020-11-28
+GoA4,Turkey,Istanbul Metro,Line M5,15 December 2017,2017-12-15
 GoA4,Turkey,Istanbul Metro,Line M8,6 January 2023,2023-01-06
+GoA4,Turkey,Istanbul Metro,Line M12,19 December 2026,2026-12-19
 GoA4,United Arab Emirates,Dubai International Airport Automated People Mover,Terminal 1 APM,2016,2016
 GoA4,United Arab Emirates,Dubai International Airport Automated People Mover,Terminal 3 APM,January 2013,2013-01
 GoA4,United Arab Emirates,Dubai Metro,Red Line,9 September 2009,2009-09-09

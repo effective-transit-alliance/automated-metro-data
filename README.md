@@ -64,7 +64,7 @@ A line counts as automated if its GoA is above GoA2:
   built for UTO, with GoA4-capable trains and signalling (and usually platform screen doors),
   that run with a driver in the cab who closes the doors and starts each departure.
   This is the norm for new Indian metro lines
-  (Mumbai Lines 2A, 7, 3, 2B, and 9, Bengaluru's Yellow Line, Bhopal, Indore,
+  (Mumbai Lines 2A, 7, 3, 2B, and 9, Bengaluru's Yellow and Pink Lines, Bhopal, Indore,
   Navi Mumbai Line 1, Delhi's Grey Line, and Chennai's Yellow Line).
 
 Lines with only CBTC signalling, without those UTO features, are GoA2 and not counted.
@@ -75,27 +75,27 @@ Lines converted to UTO long after opening, such as Guangzhou Line 7
 
 ![Share of new metro lines that are automated, by year](charts/automated_share_by_year_2016_to_2026.svg)
 
-Of the **362 new lines** opened from 2016-01-01 through 2026-10-17
+Of the **371 new lines** opened from 2016-01-01 through 2026-12-26
 that are new-build, fully grade-separated, and not mainline,
-**136 (38%) are automated** above GoA2.
+**142 (38%) are automated** above GoA2.
 They're listed in [`data/metro_like_openings.csv`](data/metro_like_openings.csv)
 and [`data/automated_metro_like_openings.csv`](data/automated_metro_like_openings.csv).
 
 - **The share has risen sharply.**
   It was 19% (32 of 168) for lines opened in 2016–2020,
-  54% (104 of 194) in 2021–2026,
-  and 65% (56 of 86) in 2024–2026.
+  54% (110 of 203) in 2021–2026,
+  and 65% (62 of 95) in 2024–2026.
 - **China drove the rise.**
-  China opened 234 of the 362 lines.
+  China opened 239 of the 371 lines.
   Its automated share went from 6% (6 of 107) in 2016–2020
-  to 65% (33 of 51) in 2024–2026,
+  to 66% (37 of 56) in 2024–2026,
   as fully automated operation became the default for new Chinese metro lines.
 - **Elsewhere the share has been steadier and higher.**
-  Outside China, 52% of new lines (66 of 128) are automated,
-  and 56% (53 of 94) excluding India.
-  In India, 13 of 34 new lines (38%) are automated:
+  Outside China, 52% of new lines (68 of 132) are automated,
+  and 56% (54 of 96) excluding India.
+  In India, 14 of 36 new lines (39%) are automated:
   Delhi's Magenta and Pink lines at GoA4,
-  and 11 lines at GoA2.5.
+  and 12 lines at GoA2.5.
 - Almost all of the rest are GoA4;
   the only GoA3 line is Jakarta's Jabodebek LRT.
 
@@ -111,25 +111,28 @@ in which 121 of 340 new lines (36%) are automated worldwide.
 Every chart also has a km version (`automated_km_share_*`),
 counting the km of every grade-separated, non-mainline opening,
 new lines and extensions alike, each extension taking its line's GoA:
-3,400 of 11,597 km (29%) opened in 2016–2026 are automated worldwide,
-23% in mainland China and 45% elsewhere.
+3,647 of 11,919 km (31%) opened in 2016–2026 are automated worldwide,
+25% in mainland China and 45% elsewhere.
 The km share is lower than the line share because extensions,
 mostly of older lines built before automation was common, add many non-automated km.
-108 openings of unknown length (35 new lines and 73 extensions,
+111 openings of unknown length (36 new lines and 75 extensions,
 listed in [`data/unknown_length_openings.csv`](data/unknown_length_openings.csv)) are left out.
 The numbers per year are in `data/automated*_share_by_year*.csv`,
 named like the charts.
 
 ### Caveats
 
-- **2026 is a partial year,** through UrbanRail.net's last entry (2026-10-17),
-  and is skewed toward lines opened outside China.
+- **2026 is a partial year,** through UrbanRail.net's last entry (2026-12-26).
   Chinese cities rush to open lines before the year ends,
-  so 25–64% of each year's new Chinese lines open in December;
-  none of 2026's December openings are in yet.
-  With only 10 Chinese lines so far,
-  a few non-automated ones (Changchun Lines 5 and 7, Nanjing Line 6,
-  and two suburban lines) pull its share down to 50%,
+  so 25–64% of each year's new Chinese lines from 2016 to 2025 opened in December.
+  Only the last days of December are missing from 2026,
+  but they matter:
+  the openings already announced for them, such as Ningbo Line 10 (December 28)
+  and the Hangzhou–Deqing line (December 30), aren't counted yet.
+  Of 2026's 15 new Chinese lines so far, only one opened in December (Beijing Line 22).
+  Six of the 15 aren't automated (Changchun Lines 5 and 7, Nanjing Line 6, Ürümqi Line 2,
+  and two suburban lines),
+  which puts the Chinese share at 60% (9 of 15),
   against 79% in 2025.
   The GoA of Chinese lines opened since July 2026 also comes from news coverage of their openings,
   since CAMET's next per-line table (around January 2027) isn't out yet.
@@ -154,7 +157,7 @@ named like the charts.
   but its FAO km totals match eight pre-2021 lines,
   six of them opened since 2016,
   including the Daxing Airport Express.
-  The seven Chinese lines opened in the second half of 2026 aren't in a CAMET table yet;
+  The twelve Chinese lines opened in the second half of 2026 aren't in a CAMET table yet;
   their GoA comes from news coverage of their openings.
   Every counted line has a source in `GoA_source`.
   Outside China, a line's GoA comes from Wikipedia's

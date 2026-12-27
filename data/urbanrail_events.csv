@@ -1947,6 +1947,7 @@ db797a9e,2026-04-22,s-bahn,as,cn,Nanjing,[S2] Xishanqiao — Taibai (54.2 km),54
 77378f52,2026-04-26,s-bahn,as,cn,Jinhua,Lingyun — Yiwu Railway Station (3.6 km),3.6,,as/cn/jinhua/jinhua.htm,
 7793730c,2026-05-01,metro,as,cn,Wuhan,[12] Gangduhuayuan — Moshuihu Park (35.3 km),35.3,NEW LINE!,as/cn/wuhan/wuhan.htm,Line 12
 bee5e73d,2026-05-08,metro,,,Los Angeles,[D] Wilshire/Western — Wilshire/La Cienega (6.2 km),6.2,,,D
+a69307e7,2026-05-12,metro,as,ir,Tehran,[7] Basij — Varzeshgah-e Takhti (2.5 km),2.5,,as/ir/tehr/tehran.htm,Line 7
 bcd10fd3,2026-05-16,metro,as,kz,Astana,[M] Nurly Zhol — Airport (21.3 km),21.3,NEW METRO!,as/kz/astana/astana.htm,M
 a4ef64e2,2026-05-18,tram,,,Kansas City,River Market North — Riverfront (1.2 km),1.2,,,
 50940344,2026-05-18,metro,,,Montreal,[REM] Bois Franc – Anse à l'Orme (8.6 km),8.6,,,REM
@@ -2003,3 +2004,34 @@ e3e8ed1c,2026-09-29,metro,as,cn,Nanjing,[6] Qixiashan — Nanjing South Railway 
 fa70bc67,2026-10-29,metro,as,cn,Wuhan,[12] Moshuihu Park — Gangduhuayuan (24.6 km),24.6,,as/cn/wuhan/wuhan.htm,Line 12
 7efc5335,2026-10-29,s-bahn,as,cn,Wuhan,[Yangluo Line] Houhu Boulevard — Zhongyi Road (2.2 km),2.2,,as/cn/wuhan/wuhan.htm,Yangluo Line
 c3ee8365,2026-10-30,metro,,,Sydney,[M1] Sydenham — Bankstown (13.3 km),13.3,,,M1
+2351ba2c,2026-11-04,s-bahn,eu,it,Palermo,Giachery — Politeama (1.6 km),1.6,,eu/it/pal/palermo.htm,
+e465a1cb,2026-11-04,metro,as,in,Pune,[Pink Line] Maan — District Court (23.3 km),23.3,NEW LINE!,as/in/pune/pune.htm,Pink Line
+3a078864,2026-11-07,tram,eu,fi,Helsinki,[11·12] Hakaniemi — Kruunuvuorenranta/Yliskylä (7.3 km),7.3,,eu/fi/helsinki/hel-tram/helsinki-tram.htm,11·12
+b371a5ae,2026-11-12,metro,as,cn,Chongqing,[15] Jingkou — Liangjiang Movie City (48 km),48,NEW LINE!,as/cn/chon/chongqing.htm,Line 15
+23d62cf6,2026-11-13,metro,as,in,Bengaluru,[Pink Line] Kalena Agrahara — S.G. Palya (7.5 km),7.5,NEW LINE!,as/in/banl/bangalore.htm,Pink Line
+e689914b,2026-11-15,metro,as,cn,Ürümqi,[2] Huashan Street — Nanmen (14 km),14,NEW LINE!,as/cn/urumqi/urumqi.htm,Line 2
+6231b614,2026-11-19,s-bahn,as,cn,Hefei,[S1] Shengzhongyiyuan Xiqu — Xinqiao Terminal 2 (34.5 km),34.5,NEW LINE!,as/cn/hefei/hefei.htm,S1
+5090b811,2026-11-21,s-bahn,eu,es,Donostia/San Sebastián,[T1] Lugaritz — Amara (3.5 km),3.5,,eu/es/doss/donostia.htm,T1
+1ab63721,2026-11-26,metro,as,ir,Mashhad,[3] Shohada — Imam Reza Terminal,,NEW LINE!,as/ir/mash/mashhad.htm,Line 3
+6e6ee095,2026-11-28,metro,as,cn,Tianjin,[8] Lushuidao — Zhongbei (23 km),23,,as/cn/tian/tianjin.htm,Line 8
+ee58980f,2026-11-30,tram,eu,de,Essen,[108] Hindenburgstraße — Hollestraße (1.1 km),1.1,,eu/de/e/essen.htm,Line 108
+e3e547b9,2026-11-30,tram,eu,de,Essen,[ — Am Freistein ],,,eu/de/e/essen.htm, — Am Freistein 
+7c494edd,2026-11-30,light-rail,,,St. Louis,[RL] Shiloh-Scott — MidAmerica Airport (8.3 km),8.3,,,RL
+5de1b562,2026-12-01,metro,as,kz,Almaty,[1] Bauyrzhan Momyshuly — Kalkaman (2.3 km),2.3,,as/kz/almaty/almaty.htm,Line 1
+209ebc8b,2026-12-01,s-bahn,as,cn,Fuzhou,[6] Wanshou — Shibakongzha (5.6 km),5.6,,as/cn/fuzhou/fuzhou.htm,Line 6
+39bf5b96,2026-12-04,tram,as,il,Jerusalem,[L4] Gonenim — Gilo West (5.3 km),5.3,,as/il/jeru/jerusalem.htm,Line 4
+f605e7fa,2026-12-10,tram,eu,hr,Zagreb,[8] Zaprude — Hrelic (1.5 km),1.5,,eu/hr/zagreb/zagreb.htm,Line 8
+a059651e,2026-12-13,tram,eu,ch,Lausanne,[5] Flon — Renens Gare (4.6 km),4.6,NEW TRAM!,eu/ch/vd/lausanne.htm,Line 5
+c89cb900,2026-12-13,tram,eu,de,Nuremberg,[7] Rathenauplatz — Stadtpark (1 km),1,,eu/de/n/tram/nuernberg-tram.htm,Line 7
+0a5d417b,2026-12-14,metro,as,cn,Wuxi,[4] Wuxi Taihu International Expo Center — Xishi Road (8.3 km),8.3,,as/cn/wuxi/wuxi.htm,Line 4
+9b3f1f51,2026-12-16,tram,eu,ru,St. Petersburg,"[22] Valdayskaya ulitsa — Slavyanka, Kolpinskoe Shosse",,,eu/ru/pet/tram/petersburg-tram.htm,Line 22
+f2a9a121,2026-12-19,metro,as,tr,Istanbul,[M12] 60. Yil Parki — Kazim Karabekir (13 km),13,NEW LINE!,as/tr/istanbul/istanbul.htm,M12
+dd022466,2026-12-21,metro,as,cn,Changchun,[1] Hongzuizi — Xingqi Lu (7 km),7,,as/cn/chan/changchun.htm,Line 1
+2ee39221,2026-12-23,tram,eu,es,Jaén,[1] Vaciacostales – Plaza de la Constitución (4.7 km),4.7,NEW TRAM!,eu/es/jaen/jaen.htm,Line 1
+01e7abd8,2026-12-23,light-rail,,,Mendoza,[102/103] Pellegrini – Benegas (4.8 km),4.8,,,102/103
+9c9219b1,2026-12-26,s-bahn,as,cn,Beijing,[22] Hongmiao — Pinggu (78 km),78,NEW LINE!,as/cn/beij/beijing.htm,Line 22
+7c12535d,2026-12-26,s-bahn,as,cn,Hefei,[S1] Shengzhongyiyuan Xiqu — Wulidun (1.2 km),1.2,,as/cn/hefei/hefei.htm,S1
+c870980c,2026-12-26,metro,as,cn,Jinan,[3] Yaoqiang Airport South — Yaoqiang Airport,,,as/cn/jinan/jinan.htm,Line 3
+f4ca22fc,2026-12-26,metro,as,cn,Qingdao,[2] Licun Park — International Horticultural Exposition Park (8.9 km),8.9,,as/cn/qing/qingdao.htm,Line 2
+f0f85222,2026-12-26,metro,as,cn,Shijiazhuang,[1] Xiwang — Huai'anxilu & Fuze — Dongyang,,,as/cn/shijiazhuang/shijiazhuang.htm,Line 1
+7d0b2da1,2026-12-26,metro,,,Singapore,[DTL/TEL] Expo — Bayshore (4.3 km),4.3,,,DTL/TEL
