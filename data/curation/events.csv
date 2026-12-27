@@ -411,3 +411,6 @@ bcd10fd3,,,,Astana LRT,,,,,
 4be7dadc,,,,Guangzhou–Shenzhen Intercity,,,,,
 9a257bad,,,,,yes,,,,"Kalamaria branch, run as a separate line sharing the Line 1 trunk"
 074e3a6d,,,,City Rail Link,,,,,new mainline tunnel
+6e6ee095,,,,,yes,,,,"first opening of Line 8 as its own line, though it absorbed Line 6 phase 2 (2021)"
+e3e547b9,,,,,,no,,,"part of 108 (ee58980f), split by its brackets"
+9c9219b1,,,,,,,,,suburban line built as urban rail
